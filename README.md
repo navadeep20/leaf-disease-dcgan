@@ -181,7 +181,7 @@ Deployment as a cloud-based API
 Mobile-friendly interface
 
 👤 Author
-Navadeep
-B.Tech CSE – Generative AI & Machine Learning
+Batch-8, GAN for Images
+B.Tech CSE 
 GitHub: https://github.com/navadeep20
 
